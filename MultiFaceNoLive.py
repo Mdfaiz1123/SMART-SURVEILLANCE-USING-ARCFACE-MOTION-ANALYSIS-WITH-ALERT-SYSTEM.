@@ -211,7 +211,7 @@ while True:
                 filename11 = 'alert.wav'
                 winsound.PlaySound(filename11, winsound.SND_FILENAME)
 
-                outFileName = 'static/out.jpg'
+                outFileName = 'static/'
                 cv2.imwrite(outFileName, frame)
 
                 import smtplib
